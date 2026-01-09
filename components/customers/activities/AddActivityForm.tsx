@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { CustomerActivity, ActivityFormData, customerActivityService } from '@/services/customerActivity.service';
-import { Button } from '@/components/ui/button'; // Assuming you have a button component, otherwise use standard <button>
+// Button import removed - using standard <button> instead as implemented below
+
 import { toast } from 'react-toastify';
 import { Calendar, MessageSquare, UserCheck, AlertCircle } from 'lucide-react';
 
